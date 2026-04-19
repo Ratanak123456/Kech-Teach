@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KechTease - Contact & Support</title>
+    <link rel="stylesheet" href="../output.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root { scroll-behavior: smooth; }
+        .glass {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .dark .glass {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .faq-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-bg text-text transition-colors duration-300">
+    <!-- Header -->
+    <header class="sticky top-6 z-50 mx-auto w-full max-w-7xl px-4">
+        <div class="glass flex items-center justify-between py-3 px-6 rounded-3xl shadow-sm">
+            <a href="../../index.html" class="flex items-center gap-3 group">
+                <div class="bg-primary p-2 rounded-xl group-hover:rotate-12 transition-transform">
+                    <img src="../assets/white.svg" alt="Logo" class="h-8 w-auto">
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-1">
+                <a href="../../index.html" class="px-4 py-2 rounded-xl text-sm font-semibold hover:bg-primary/10 transition-colors">Home</a>
+                <a href="explore.html" class="px-4 py-2 rounded-xl text-sm font-bold bg-primary text-white">Explore</a>
+                <a href="contact.html" class="px-4 py-2 rounded-xl text-sm font-semibold hover:bg-primary/10 transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <button onclick="toggleTheme()" class="p-2.5 rounded-xl bg-card text-text border border-border hover:border-primary transition-all">
+                    <i data-lucide="sun" class="sun-icon hidden w-5 h-5"></i>
+                    <i data-lucide="moon" class="moon-icon w-5 h-5"></i>
+                </button>
+                <a href="profile.html" class="relative group">
+                    <img src="https://img.daisyui.com/images/profile/demo/spiderperson@192.webp" alt="Profile" class="w-10 h-10 rounded-full border-2 border-transparent group-hover:border-primary transition-all">
+                </a>
+                <button onclick="toggleMobileMenu()" class="md:hidden p-2 text-text">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-24">
+        <!-- Contact Header -->
+        <section class="text-center mb-16" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl font-black text-text mb-6">Get in <span class="text-primary">Touch</span></h1>
+            <p class="text-xl text-subtext max-w-2xl mx-auto leading-relaxed">Have questions about your next adventure? Our team is here to help you plan the perfect trip.</p>
+        </section>
+
+        <!-- Form Section -->
+        <section class="max-w-4xl mx-auto mb-32">
+            <div class="bg-card p-10 md:p-16 rounded-[3rem] shadow-lg border border-border relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-primary opacity-5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                
+                <form onsubmit="event.preventDefault(); alert('Message sent!');" class="space-y-8 relative z-10">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="space-y-2">
+                            <label class="block text-xs font-black uppercase tracking-widest text-primary ml-2">Full Name</label>
+                            <input type="text" required class="w-full px-6 py-4 border-2 border-border rounded-2xl bg-bg text-text focus:border-primary focus:ring-4 focus:ring-primary/10 outline-none transition-all" placeholder="Alex Morgan">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="block text-xs font-black uppercase tracking-widest text-primary ml-2">Email Address</label>
+                            <input type="email" required class="w-full px-6 py-4 border-2 border-border rounded-2xl bg-bg text-text focus:border-primary focus:ring-4 focus:ring-primary/10 outline-none transition-all" placeholder="alex@luxury.com">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-xs font-black uppercase tracking-widest text-primary ml-2">How can we help?</label>
+                        <textarea required rows="5" class="w-full px-6 py-4 border-2 border-border rounded-2xl bg-bg text-text focus:border-primary focus:ring-4 focus:ring-primary/10 outline-none transition-all" placeholder="Tell us about your travel plans..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-primary text-white py-5 rounded-2xl font-black text-xl hover:scale-[0.99] transition-transform shadow-orange-500/20">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- NEW SECTION: Global Concierge Hubs -->
+        <section class="py-24 border-t border-border">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-primary font-bold tracking-[0.2em] uppercase text-xs mb-4 block">Visit Us</span>
+                <h2 class="text-4xl md:text-5xl font-black mb-6">Our Concierge Hubs</h2>
+                <p class="text-lg text-subtext max-w-2xl mx-auto">Experience our hospitality in person at our dedicated travel lounges.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Phnom Penh -->
+                <article class="bg-card p-8 rounded-4xl border border-border hover:border-primary transition-all group" data-aos="fade-up">
+                    <div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i data-lucide="building-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Phnom Penh Hub</h3>
+                    <p class="text-subtext text-sm leading-relaxed mb-6">No. 123, Preah Sihanouk Blvd, Sangkat Chaktomuk, Phnom Penh, Cambodia</p>
+                    <div class="space-y-3 pt-6 border-t border-border">
+                        <div class="flex items-center gap-3 text-sm font-medium"><i data-lucide="phone" class="w-4 h-4 text-primary"></i> +855 23 456 789</div>
+                        <div class="flex items-center gap-3 text-sm font-medium"><i data-lucide="mail" class="w-4 h-4 text-primary"></i> phnompenh@kechtease.com</div>
+                    </div>
+                </article>
+
+                <!-- Siem Reap -->
+                <article class="bg-card p-8 rounded-4xl border border-border hover:border-primary transition-all group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i data-lucide="palmtree" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Cultural Desk</h3>
+                    <p class="text-subtext text-sm leading-relaxed mb-6">Street 08, Pub Street Area, Krong Siem Reap, Cambodia</p>
+                    <div class="space-y-3 pt-6 border-t border-border">
+                        <div class="flex items-center gap-3 text-sm font-medium"><i data-lucide="phone" class="w-4 h-4 text-primary"></i> +855 63 987 654</div>
+                        <div class="flex items-center gap-3 text-sm font-medium"><i data-lucide="mail" class="w-4 h-4 text-primary"></i> siemreap@kechtease.com</div>
+                    </div>
+                </article>
+
+                <!-- Sihanoukville -->
+                <article class="bg-card p-8 rounded-4xl border border-border hover:border-primary transition-all group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+                        <i data-lucide="waves" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Coastal Lounge</h3>
+                    <p class="text-subtext text-sm leading-relaxed mb-6">Ochheuteal Street, Sangkat 4, Krong Preah Sihanouk, Cambodia</p>
+                    <div class="space-y-3 pt-6 border-t border-border">
+                        <div class="flex items-center gap-3 text-sm font-medium"><i data-lucide="phone" class="w-4 h-4 text-primary"></i> +855 34 111 222</div>
+                        <div class="flex items-center gap-3 text-sm font-medium"><i data-lucide="mail" class="w-4 h-4 text-primary"></i> coastal@kechtease.com</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="py-24 border-t border-border">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-primary font-bold tracking-[0.2em] uppercase text-xs mb-4 block">Information Desk</span>
+                <h2 class="text-4xl md:text-5xl font-black mb-6">Frequently Asked Questions</h2>
+                <p class="text-lg text-subtext max-w-2xl mx-auto">Everything you need to know about our services, booking process, and more.</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-4">
+                <article class="faq-item" data-aos="fade-up">
+                    <button onclick="toggleFaq(0)" class="w-full flex items-center justify-between p-6 rounded-2xl bg-card border border-border hover:border-primary transition-all text-left">
+                        <span class="text-lg font-bold">How do I book a hotel or destination?</span>
+                        <div id="faq-icon-0" class="transition-transform text-primary"><i data-lucide="plus" class="w-5 h-5"></i></div>
+                    </button>
+                    <div id="faq-ans-0" class="max-h-0 overflow-hidden faq-transition opacity-0">
+                        <div class="p-8 text-subtext leading-relaxed bg-card rounded-b-2xl -mt-4 border-x border-b border-border">
+                            Simply browse our curated collection of destinations and hotels. Once you find your perfect match, select your dates and click 'Book Now'. Our secure checkout will guide you through the 3-step process.
+                        </div>
+                    </div>
+                </article>
+
+                <article class="faq-item" data-aos="fade-up" data-aos-delay="50">
+                    <button onclick="toggleFaq(1)" class="w-full flex items-center justify-between p-6 rounded-2xl bg-card border border-border hover:border-primary transition-all text-left">
+                        <span class="text-lg font-bold">Can I modify or cancel my reservation?</span>
+                        <div id="faq-icon-1" class="transition-transform text-primary"><i data-lucide="plus" class="w-5 h-5"></i></div>
+                    </button>
+                    <div id="faq-ans-1" class="max-h-0 overflow-hidden faq-transition opacity-0">
+                        <div class="p-8 text-subtext leading-relaxed bg-card rounded-b-2xl -mt-4 border-x border-b border-border">
+                            Yes, most of our luxury partners offer free cancellation up to 48 hours before check-in. You can manage all your bookings directly from your account dashboard under 'My Bookings'.
+                        </div>
+                    </div>
+                </article>
+
+                <article class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <button onclick="toggleFaq(2)" class="w-full flex items-center justify-between p-6 rounded-2xl bg-card border border-border hover:border-primary transition-all text-left">
+                        <span class="text-lg font-bold">What payment methods do you accept?</span>
+                        <div id="faq-icon-2" class="transition-transform text-primary"><i data-lucide="plus" class="w-5 h-5"></i></div>
+                    </button>
+                    <div id="faq-ans-2" class="max-h-0 overflow-hidden faq-transition opacity-0">
+                        <div class="p-8 text-subtext leading-relaxed bg-card rounded-b-2xl -mt-4 border-x border-b border-border">
+                            We accept all major credit cards (Visa, Mastercard, AMEX), PayPal, and secure bank transfers. For premium members, we also offer flexible installment plans for high-value bookings.
+                        </div>
+                    </div>
+                </article>
+
+                <article class="faq-item" data-aos="fade-up" data-aos-delay="150">
+                    <button onclick="toggleFaq(3)" class="w-full flex items-center justify-between p-6 rounded-2xl bg-card border border-border hover:border-primary transition-all text-left">
+                        <span class="text-lg font-bold">Do you provide airport transfer services?</span>
+                        <div id="faq-icon-3" class="transition-transform text-primary"><i data-lucide="plus" class="w-5 h-5"></i></div>
+                    </button>
+                    <div id="faq-ans-3" class="max-h-0 overflow-hidden faq-transition opacity-0">
+                        <div class="p-8 text-subtext leading-relaxed bg-card rounded-b-2xl -mt-4 border-x border-b border-border">
+                            Many of our 'Top Rated Hotels' include complimentary VIP airport pickup. You can filter for this amenity in the Explore page or add it as a concierge service during checkout.
+                        </div>
+                    </div>
+                </article>
+
+                <article class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <button onclick="toggleFaq(4)" class="w-full flex items-center justify-between p-6 rounded-2xl bg-card border border-border hover:border-primary transition-all text-left">
+                        <span class="text-lg font-bold">How can I become a Premium Member?</span>
+                        <div id="faq-icon-4" class="transition-transform text-primary"><i data-lucide="plus" class="w-5 h-5"></i></div>
+                    </button>
+                    <div id="faq-ans-4" class="max-h-0 overflow-hidden faq-transition opacity-0">
+                        <div class="p-8 text-subtext leading-relaxed bg-card rounded-b-2xl -mt-4 border-x border-b border-border">
+                            Premium membership is available to travelers who have completed 5 or more bookings through our platform, or through a standalone annual subscription. Benefits include early access to deals and 24/7 concierge support.
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-linear-to-br from-primary to-primary-hover text-white pt-12 pb-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
+                <div class="mb-6">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <img src="../assets/white.svg" alt="Logo" class="h-16 w-auto">
+                        <div>
+                            <p class="text-xs text-white/70 mb-1">Powered by</p>
+                            <span class="text-xl font-bold tracking-tight">KechTease</span>
+                        </div>
+                    </div>
+                    <p class="text-white/80 text-sm leading-relaxed">Discover the beauty of Cambodia and beyond. KechTease helps you explore stunning destinations, find the best hotels, and plan unforgettable adventures.</p>
+                </div>
+                
+                <nav>
+                    <h4 class="font-bold text-lg mb-6 uppercase tracking-wider">Explore</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">Popular Places</a></li>
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">Hotel Deals</a></li>
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">Travel Guides</a></li>
+                    </ul>
+                </nav>
+
+                <nav>
+                    <h4 class="font-bold text-lg mb-6 uppercase tracking-wider">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="text-white/80 hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </nav>
+
+                <section>
+                    <h4 class="font-bold text-lg mb-6 uppercase tracking-wider">Newsletter</h4>
+                    <div class="flex p-1 bg-white rounded-lg">
+                        <input type="email" placeholder="Email" class="w-full px-4 py-2 bg-transparent border-none text-gray-800 focus:ring-0">
+                        <button class="bg-primary text-white p-2 rounded-md"><i data-lucide="send" class="w-5 h-5"></i></button>
+                    </div>
+                </section>
+            </div>
+            
+            <div class="pt-10 border-t border-white/20 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-white/70 text-sm">© <time datetime="2025">2025</time> KechTease Luxury Travel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        lucide.createIcons();
+        AOS.init({ duration: 1000, once: true });
+
+        function toggleFaq(index) {
+            const ans = document.getElementById(`faq-ans-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            const isOpen = !ans.classList.contains('max-h-0');
+            
+            // Close all
+            document.querySelectorAll('[id^="faq-ans-"]').forEach(el => {
+                el.classList.add('max-h-0', 'opacity-0');
+                el.classList.remove('max-h-96', 'opacity-100');
+            });
+            document.querySelectorAll('[id^="faq-icon-"]').forEach(el => {
+                el.style.transform = 'rotate(0deg)';
+            });
+
+            if (!isOpen) {
+                ans.classList.remove('max-h-0', 'opacity-0');
+                ans.classList.add('max-h-96', 'opacity-100');
+                icon.style.transform = 'rotate(45deg)';
+            }
+        }
+    </script>
+</body>
+</html>
